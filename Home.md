@@ -17,4 +17,4 @@ The period or frequency of each EOF is estimated from the oscillatory pairs (i.e
 * Article by Vautard, Yiou, and Ghil, Physica D 58, 95-126, 1992.
 * Book by J.B. Elsner and A.A. Tsonis, [Singular Spectrum Analysis - A New Tool in Time Series Analysis.](http://books.google.com/books/about/Singular_Spectrum_Analysis.html?id=pHsGF9WIBxkC) 
 
-![Example of SSA reconstruction plots](https://ssa-py.googlecode.com/git/Test1/Step010b_ReconstructionOriginalResidualPlot&ExplainedVariance.png)
+![Example of SSA reconstruction plots](https://github.com/ksed/ssa-py/blob/master/Test1/Step010b_ReconstructionOriginalResidualPlot&ExplainedVariance.png?raw=true)

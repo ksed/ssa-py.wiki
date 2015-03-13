@@ -1,4 +1,4 @@
-##ssa-py is a singular spectrum analysis (SSA) suite for Python!
+**ssa-py is a singular spectrum analysis (SSA) suite for Python!**
 
 This suite is written for use with Python 2.7, and the wizard-like routine in ssa.py has an input-file handling routine that may be peculiar to Windows.
 
@@ -6,7 +6,7 @@ The root or primary ssa routines (in ssa_root.py) were originally developed in M
 
 The main sss.py file is designed to act like a wizard that queries the user for all necessary data and parameters. Visit the source/browse tab to download and/or to request permission to contribute to this project, or the Installation tab to learn how to install, or the tutorial to start using it.
 
-###General SSA Instructions (adapted from Tongying Shun):
+**General SSA Instructions (adapted from Tongying Shun):**
 
 This routine performs Singular Spectrum Analysis for one time series. It is related to principal components analysis in that it identifies principal components within a time series, i.e. similar to what you might expect from Fourier analysis. There are many good textbooks that describe the pros and cons and limitations of this technique that you need to read in order to apply the results correctly.
 

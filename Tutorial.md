@@ -15,11 +15,11 @@ When you first run ssa.py, it will give you some preliminary information about S
 
 Once you have selected a text file, ssa.py will report certain statistics about the time series, and then plot the raw time-series for you. Recall again that you can pan, zoom, export, and otherwise manipulate this figure for your session-documentation needs. 
 
-![Example of raw time-series plot](https://ssa-py.googlecode.com/git/Test1/Step02_RawTimeSeriesPlot.png)
+![Example of raw time-series plot](https://github.com/ksed/ssa-py/blob/master/Test1/Step02_RawTimeSeriesPlot.png?raw=true)
 
 Once you close this figure, ssa.py will optionally permit you to resample or time-average the raw measurements before beginning the actual SSA routine.
 
-![Example of Optional time-series resampling](https://ssa-py.googlecode.com/git/Test1/Step03_OptionalTimeResampling-Averaging.png)
+![Example of Optional time-series resampling](https://github.com/ksed/ssa-py/blob/master/Test1/Step03_OptionalTimeResampling-Averaging.png?raw=true)
 
 If you choose to resample or time-average the raw data, ssa.py will prompt you for the necessary parameters, and then automatically use this modified data for the subsequent SSA routine.
 
@@ -27,7 +27,7 @@ If you choose to resample or time-average the raw data, ssa.py will prompt you f
 
 Once leave the previous data-manipulation step, ssa.py will then prompt you for the SSA embedding dimension, M. M is time-lag or window over which SSA computes the autocovariance within the dataset. Reading about principal components analysis and autocovariance will help you understand how to properly set the embedding dimension, but the commonly accepted upper limit for M is between 1/3 to 1/2 the total time series lenght, N. SSA will not reliably be able to resolve the frequency of components that have a wavelength significantly larger than M, and may not accurately reflect the significance of all the components when longer trends exist in the datset (which relates to the SSA assumption of stationarity).
 
-![Example of entry form for Embedding Dimention, m](https://ssa-py.googlecode.com/git/Test1/Step04_EnterAnEmbeddingDimension_A-Time-Lag.png)
+![Example of entry form for Embedding Dimention, m](https://github.com/ksed/ssa-py/blob/master/Test1/Step04_EnterAnEmbeddingDimension_A-Time-Lag.png?raw=true)
 
 Once you specify M, you will be presented with 2 ways to view the eigenvalues, which you will use to find significant components within the starting time series. You will be able to select a different M-value within the same runtime-session if you decide that your first attempt was not ideal.
 
@@ -39,7 +39,7 @@ After the ranked eigenvalue plot, ssa.py will then use a Fast Fourier Transform 
 
 ~After the ranked eigenvalue plot, ssa.py will then use a Fast Fourier Transform method to calculate the most dominant frequency of each eigenvector. It will then plot the normalized eigenvalue (or spectral power) versus eigenvector frequency (in cycles per time step), which we will refer to as an eigenspectrum graph.
 
-![Example of power-spectrum plot](https://ssa-py.googlecode.com/git/Test1/Step05_Eigenspectrum_NormalizeEigenvalueOrPowerVersusFrequency.png)
+![Example of power-spectrum plot](https://github.com/ksed/ssa-py/blob/master/Test1/Step05_Eigenspectrum_NormalizeEigenvalueOrPowerVersusFrequency.png?raw=true)
 
 The first thing to note about this graph for the present example is that most of the eigenvalues in this plot conform to a "noise envelope" or "noise floor" that slopes to the right (i.e. toward higher-frequency or smaller wavelength). This left-skew in the noise floor is commonly referred to a "red-noise" pattern, indicating that the phenomenon or process that influenced this measurement prefers or allows-to-pass more low-frequency variation than high-frequency variation (i.e. behaving like a a low-pass filter or sieve).
 
@@ -49,28 +49,28 @@ The next thing to note about this graph are the few components (roughly 6 pairs 
 
 Once you close, ssa.py will then ask you if you want to select components from the eigenspectrum or not. If not, it then ask you if you want to consider a different M-value before terminating your analysis session. However, if you do opt to select components, it will then ask you if you want to fit a "red-noise" or power-law function to noise floor. Whichever fitting function you select, ssa.py will then give you another eigenspecturum graph. However, this eigenspectrum graph will be interactive in that it will be waiting for you to click two points within the graph/figure to define a line. Upon your second-click (a point within the graph), ssa.py will then draw a line between your two points. When you close this figure, ssa.py will then use that line (or if you specified one) to select the components that are above this line and fit your remaining components with the noise-floor-fitting method that you chose beforehand. If however, you didn't specify a line, ssa.py will simply select the highest (i.e. in spectral power) 20 eigenvalue components instead.
 
-![Example of noise-floor fitting and component selection](https://ssa-py.googlecode.com/git/Test1/Step06_NoiseFloorFittingFunction&ComponentSelectionViaLine.png)
+![Example of noise-floor fitting and component selection](https://github.com/ksed/ssa-py/blob/master/Test1/Step06_NoiseFloorFittingFunction&ComponentSelectionViaLine.png?raw=true)
 
 Once you have selected components this way, ssa.py will then open two new figures. The first will be an eigenspectrum graph with selected components circled and with the fitted noise-floor between dashed and area-shaded 95-percentile confidence intervals. The second graph will plot the eigenvectors for the selected components with labels indicating the dominant wavelength.
 
 The second graph allows you to see how cleanly SSA was able to extract each presumably-dominant component. It also allows you to see if the selected components are really pairs of eigenvalues. Pairing is important because a pair of similarly-positioned eigenvalues indicates an authentic oscillation or periodicity in the raw dataset, as opposed to a trend (often extracted by one or an odd number of harmonic eigenvectors). Any non-stationary trend should be removed before trusting SSA to reliably extract other significant components, BTW.
 
-![Example of fitted noise-floor and eigenvector plots](https://ssa-py.googlecode.com/git/Test1/Step07_FittedNoiseFloorWithSelectedComponents&SelectedEigenvectorsWithPeriod.png)
+![Example of fitted noise-floor and eigenvector plots](https://github.com/ksed/ssa-py/blob/master/Test1/Step07_FittedNoiseFloorWithSelectedComponents&SelectedEigenvectorsWithPeriod.png?raw=true)
 
 Once you close these two figures, ssa.py will ask you a series of other optional questions for further analysis. First it will ask you if you wish to plot the eigenspectrum in semi-log scale or if you want to select other components.
 
-![Example of dialogue to continue or re-fit pcs](https://ssa-py.googlecode.com/git/Test1/Step08_VerifyComponentSelection&EigenspectrumScale.png)
+![Example of dialogue to continue or re-fit pcs](https://github.com/ksed/ssa-py/blob/master/Test1/Step08_VerifyComponentSelection&EigenspectrumScale.png?raw=true)
 
 Assuming you don't go back to select other components, ssa.py will then offer to plot any eigenvector pages of your choice.
 
 After that, it will then allow you to plot any eigenvector-pairs against one another (i.e. as a parametric plot). This step requires you to select any eigenvalues that you want to plot by remembering their rank in the previous plots.
 
-![Example of optional paired eigenvector plots](https://ssa-py.googlecode.com/git/Test1/Step09_OptionalPairedEigenvectorPlots.png)
+![Example of optional paired eigenvector plots](https://github.com/ksed/ssa-py/blob/master/Test1/Step09_OptionalPairedEigenvectorPlots.png?raw=true)
 
 The last analysis that ssa.py will offer is to plot the reconstructed time series for any of your selected components against the original time series and with a residual plot (difference between the original and the reconstruction). The reconstruction steps offer several options for how to plot everything, and the ability to plot different sets of components (i.e. again by specifying the rank of the desired components). Each time it plots a reconstruction, ssa.py will report statistics for how much of the original variance is explained by the currently plotted reconstruction.
 
-![Example of optional residual plots](https://ssa-py.googlecode.com/git/Test1/Step010b_ReconstructionOriginalResidualPlot&ExplainedVariance.png)
+![Example of optional residual plots](https://github.com/ksed/ssa-py/blob/master/Test1/Step010b_ReconstructionOriginalResidualPlot&ExplainedVariance.png?raw=true)
 
 Once you exit the reconstructions, ssa.py will give you the option to save the latest version of any SSA variables to disk (i.e. as text files). That is, if you have selected components or reconstructions repeatedly, only the last-selected version of those variables can be saved to disk.
 
-![Example of optional to save data to disk](https://ssa-py.googlecode.com/git/Test1/Step011_OptionalSave-A-Variable-eg-reconstructions.png)
+![Example of optional to save data to disk](https://github.com/ksed/ssa-py/blob/master/Test1/Step011_OptionalSave-A-Variable-eg-reconstructions.png?raw=true)

@@ -4,7 +4,7 @@ This suite is written for use with Python 2.7, and the wizard-like routine in ss
 
 The root or primary ssa routines (in ssa_root.py) were originally developed in Matlab by Eric Breitenberger circa 1995, and later extended with his permission by Tongying Shun circa 1997 and Karsten Sedmera circa 2002 under the direction of Dr. Christopher Duffy. Karsten Sedmera finished translating both the core functions and the wizard-like routine into Python in 2013. With the exception of functions that were not ideal for Python, the credits for each translated function are provided in each function's doc-string.
 
-The main sss.py file is designed to act like a wizard that queries the user for all necessary data and parameters. Visit the source/browse tab to download and/or to request permission to contribute to this project, or the Installation tab to learn how to install, or the tutorial to start using it.
+The main sss.py file is designed to act like a wizard that queries the user for all necessary data and parameters. You are welcome to request permission to contribute to this project. Visit the other wiki pages to learn how to install it, and start using it.
 
 **General SSA Instructions (adapted from Tongying Shun):**
 

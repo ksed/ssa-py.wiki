@@ -7,7 +7,7 @@ The "Test1" dataset is an example of a monthy-averaged streamflow record, where 
 
 Thus ssa.py only refers to the implicit time unit of each measurement in generic terms (e.g. incrementally, cycles per time-step). However, all of the figure windows allow you to pan, zoom, export, and otherwise customize their appearance for you specific needs. The script also permits you to save any interim results at the end of your runtime session to datasets that you can later customize for your reporting needs, e.g. via Excel.
 
-**Step 1: Select a time-series, a txt file **
+**Step 1: Select a time-series, a txt file**
 
 When you first run ssa.py, it will give you some preliminary information about SSA, and then open a file-selection dialogue. Simply select an appropriately-formatted text file to begin. 
 
@@ -23,7 +23,7 @@ Once you close this figure, ssa.py will optionally permit you to resample or tim
 
 If you choose to resample or time-average the raw data, ssa.py will prompt you for the necessary parameters, and then automatically use this modified data for the subsequent SSA routine.
 
-**Step 2: Enter M, Evaluate the resultant Eigen-spectrum **
+**Step 2: Enter M, Evaluate the resultant Eigen-spectrum**
 
 Once leave the previous data-manipulation step, ssa.py will then prompt you for the SSA embedding dimension, M. M is time-lag or window over which SSA computes the autocovariance within the dataset. Reading about principal components analysis and autocovariance will help you understand how to properly set the embedding dimension, but the commonly accepted upper limit for M is between 1/3 to 1/2 the total time series lenght, N. SSA will not reliably be able to resolve the frequency of components that have a wavelength significantly larger than M, and may not accurately reflect the significance of all the components when longer trends exist in the datset (which relates to the SSA assumption of stationarity).
 
@@ -45,7 +45,7 @@ The first thing to note about this graph for the present example is that most of
 
 The next thing to note about this graph are the few components (roughly 6 pairs of eigenvalues) that appear above the rest of the eigenvalues. These higher eigenvalues explain more of the total measurement variance than the rest. We will subsequently try to select these dominant components for further analysis. However, to our knowledge, there is no known significance to the few eigenvalues that are significantly below the rest.
 
-**Step 3: Select eigenvalue pairs for evaluation **
+**Step 3: Select eigenvalue pairs for evaluation and/or reconstructions**
 
 Once you close, ssa.py will then ask you if you want to select components from the eigenspectrum or not. If not, it then ask you if you want to consider a different M-value before terminating your analysis session. However, if you do opt to select components, it will then ask you if you want to fit a "red-noise" or power-law function to noise floor. Whichever fitting function you select, ssa.py will then give you another eigenspecturum graph. However, this eigenspectrum graph will be interactive in that it will be waiting for you to click two points within the graph/figure to define a line. Upon your second-click (a point within the graph), ssa.py will then draw a line between your two points. When you close this figure, ssa.py will then use that line (or if you specified one) to select the components that are above this line and fit your remaining components with the noise-floor-fitting method that you chose beforehand. If however, you didn't specify a line, ssa.py will simply select the highest (i.e. in spectral power) 20 eigenvalue components instead.
 

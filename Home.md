@@ -14,5 +14,5 @@ Before performing SSA on a time series, you ideally should select and try a few 
 
 The period or frequency of each EOF is estimated from the oscillatory pairs (i.e. two phase-shifted eigenvectors). The usual goal of SSA is to use only a small subset of the principal components from this analysis to reconstruct the time series. Some excellent introductions to the SSA method include:
 
-*Article by Vautard, Yiou, and Ghil, Physica D 58, 95-126, 1992.
-*Book by J.B. Elsner and A.A. Tsonis, [Singular Spectrum Analysis - A New Tool in Time Series Analysis.](http://books.google.com/books/about/Singular_Spectrum_Analysis.html?id=pHsGF9WIBxkC) 
+    *Article by Vautard, Yiou, and Ghil, Physica D 58, 95-126, 1992.
+    *Book by J.B. Elsner and A.A. Tsonis, [Singular Spectrum Analysis - A New Tool in Time Series Analysis.](http://books.google.com/books/about/Singular_Spectrum_Analysis.html?id=pHsGF9WIBxkC) 

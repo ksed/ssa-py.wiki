@@ -11,7 +11,7 @@ Thus ssa.py only refers to the implicit time unit of each measurement in generic
 
 When you first run ssa.py, it will give you some preliminary information about SSA, and then open a file-selection dialogue. Simply select an appropriately-formatted text file to begin. 
 
-![Select a time series](https://ssa-py.googlecode.com/git/Test1/Step01_SelectATimeSeriesFile.png)
+![Select a time series](https://github.com/ksed/ssa-py/blob/master/Test1/Step01_SelectATimeSeriesFile.png?raw=true)
 
 Once you have selected a text file, ssa.py will report certain statistics about the time series, and then plot the raw time-series for you. Recall again that you can pan, zoom, export, and otherwise manipulate this figure for your session-documentation needs. 
 
